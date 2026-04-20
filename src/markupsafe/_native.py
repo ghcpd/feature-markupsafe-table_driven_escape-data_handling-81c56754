@@ -8,7 +8,7 @@ _ESCAPE_TABLE: dict[str, str] = {
     ">": "&gt;",
     "<": "&lt;",
     "'": "&#39;",
-    '"': "&quot;",
+    '"': "&#34;",
 }
 
 # Named-entity variant using symbolic HTML entity names where available.
